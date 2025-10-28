@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Currículum Vitae – Formato Europeo | Antonio Bastante Ros</title>
+  
+  <meta name="description" content="CV Europass de Antonio Bastante Ros, Analista-Programador en la Excma. Diputación Provincial de Ciudad Real." />
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0ea5e9;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      color: var(--fg);
+      background: var(--bg);
+      font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    }
+    .container {
+      max-width: 960px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+    header {
+      background: linear-gradient(135deg, #e6f6ff 0%, #ffffff 60%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+    }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .identity h1 { margin: 0; font-size: 28px; letter-spacing: .2px; }
+    .identity p { margin: 6px 0 0; color: var(--muted); }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--primary);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: transform .08s ease, box-shadow .2s ease, opacity .2s;
+      box-shadow: 0 2px 8px rgba(2, 132, 199, .2);
+      text-decoration: none;
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn.secondary { background: #fff; color: var(--accent); border-color: var(--border); box-shadow: 0 2px 8px rgba(15, 23, 42, .05); }
+    .btn:hover { transform: translateY(-1px); }
+
+    main { margin-top: 24px; display: grid; grid-template-columns: 1fr; gap: 20px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 1px 8px rgba(15, 23, 42, 0.04);
+    }
+    h2 { margin: 0 0 12px; font-size: 20px; border-left: 4px solid var(--primary); padding-left: 10px; }
+    h3 { margin: 16px 0 8px; font-size: 16px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 10px 20px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    ul { margin: 8px 0 0 18px; padding: 0; }
+    li { margin: 6px 0; }
+    .tag { display: inline-block; padding: 3px 8px; border: 1px solid var(--border); border-radius: 999px; background: #f1f5f9; font-size: 12px; margin: 2px 6px 2px 0; }
+
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin: 24px 0; }
+
+    @media (min-width: 900px) {
+      main { grid-template-columns: 3fr 2fr; }
+      .grid-2 { grid-template-columns: 1fr 1fr; }
+    }
+
+    /* Estilos de impresión (A4) */
+    @page { size: A4; margin: 16mm; }
+    @media print {
+      body { background: #fff; }
+      header, section { box-shadow: none; }
+      .actions { display: none !important; }
+      .container { margin: 0 auto; }
+      a { color: #000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="topbar">
+        <div class="identity">
+          <h1>Antonio Bastante Ros</h1>
+           <img src="AbastanteRos.jpg" alt="Antonio Bastante Ros" height="200" class="profile-photo">
+          <p class="meta">Analista‑Programador de Informática · Excma. Diputación Provincial de Ciudad Real</p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="#" onclick="window.print(); return false;" aria-label="Imprimir o guardar en PDF">🖨️ Imprimir / PDF</a>
+          <a class="btn secondary" href="mailto:abastante@dipucr.es" aria-label="Enviar correo">✉️ Contactar</a>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:12px">
+        <div>
+          <strong>Datos personales</strong>
+          <div class="meta">
+            DNI: 05.902.898V<br />
+            Nacionalidad: Española
+          </div>
+        </div>
+        <div>
+          <strong>Contacto</strong>
+          <div class="meta">
+            Correo profesional: <a href="mailto:abastante@dipucr.es">abastante@dipucr.es</a><br />
+            Correo personal: <a href="mailto:antonio.bastante@gmail.com">antonio.bastante@gmail.com</a><br />
+            Teléfono directo profesional: <span>926 29 56 11</span><br />
+            Movíl Personal: <span>657 15 36 03</span><br />
+            
+            Dirección profesional: <span>Plaza constitución, 1 Planta 3 Ciudad Real (Ciudad Real)</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Columna izquierda -->
+      <section>
+        <h2>Experiencia profesional</h2>
+        <article>
+          <h3>Excma. Diputación Provincial de Ciudad Real <span class="meta">· 1986 – Actualidad</span></h3>
+          <p class="meta">Cargo actual: Analista‑Programador de Informática · Cargo anterior: Programador de Informática</p>
+          <ul>
+            <li>Desarrollo, mantenimiento y análisis de sistemas de información para la administración pública.</li>
+            <li>Proyectos de modernización y transformación digital de servicios locales.</li>
+            <li>Diseño y soporte técnico de aplicaciones corporativas.</li>
+            <li>Formación y asistencia técnica a ayuntamientos (registro electrónico, ORVE y tramitación).</li>
+          </ul>
+          <h4 style="margin-top:12px">Logros destacados</h4>
+          <ul>
+            <li>Miembro del grupo de desarrollo de la plataforma <strong>ALSIGM</strong> (Ministerio de Industria y Turismo), desde la versión <strong>1.6</strong> a la <strong>3.0</strong>.</li>
+            <li>Colaborador activo en <strong>ALSIGM 5.0</strong> en el repositorio del <strong>Ministerio de Administraciones Públicas (GitHub)</strong>.</li>
+            <li>Ponente en diversos congresos de administración electrónica y TIC aplicadas al ámbito local.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2>Participación institucional</h2>
+        <ul>
+          <li>Miembro del <strong>Grupo Técnico de la Comisión de Sociedad de la Información y Tecnologías</strong> de la <strong>FEMP</strong>.</li>
+          <li>Participación en comisiones y grupos de trabajo de la administración local.</li>
+          <li>Integrante del <strong>Grupo de Trabajo de S.I.A.</strong>, contribuyendo a la redacción de las <strong>59 funciones básicas</strong> propias de la Administración Local.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Experiencia en formación</h2>
+        <p>Formador en cursos para ayuntamientos sobre:</p>
+        <ul>
+          <li>Registro electrónico</li>
+          <li>Plataforma ORVE</li>
+          <li>Procedimientos de tramitación electrónica</li>
+        </ul>
+        <p class="meta">Actividades desarrolladas para la <strong>FEMP</strong> y la <strong>Diputación de Ciudad Real</strong>.</p>
+      </section>
+
+      <!-- Columna derecha -->
+      <section>
+        <h2>Competencias profesionales</h2>
+        <ul>
+          <li>Desarrollo de software y análisis de sistemas.</li>
+          <li>Administración electrónica y tramitación digital.</li>
+          <li>Formación y capacitación técnica.</li>
+          <li>Coordinación interinstitucional y trabajo en equipo.</li>
+          <li>Normativa TIC aplicada a la administración local.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Competencias digitales</h2>
+        <p>
+          <span class="tag">ALSIGM Tramitador Electrónico</span>
+          <span class="tag">SIR/ORVE</span>
+          <span class="tag">Registro electrónico</span>
+          <span class="tag">Interoperabilidad</span>
+          <span class="tag">Firma digital</span>
+          <span class="tag">Bases de datos</span>
+          <span class="tag">Sistemas web</span>
+        </p>
+        <p class="meta">Nivel: Avanzado</p>
+      </section>
+
+      <section>
+        <h2>Publicaciones y colaboraciones</h2>
+        <ul>
+          <li>Coautor del libro <em>Enciclopedia de los servicios de certificación para las administraciones locales</em> (FEMP). 
+            <a href="http://femp.femp.es/files/566-2557-archivo/ID_Digital_VDigital.pdf" target="_blank" rel="noopener">Ver publicación (PDF)</a>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Idiomas</h2>
+        <ul>
+          <li>Español — Nativo</li>
+          <li>Ingles — Básico</li>
+            </ul>
+      </section>
+    </main>
+
+    <footer>
+      Última actualización: <span id="updated"></span>
+    </footer>
+  </div>
+
+  <script>
+    // Mostrar fecha de última actualización
+    (function(){
+      try {
+        const d = new Date(document.lastModified);
+        const fmt = d.toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: '2-digit' });
+        document.getElementById('updated').textContent = fmt;
+      } catch (_) {
+        document.getElementById('updated').textContent = '';
+      }
+    })();
+  </script>
+</body>
+</html>
